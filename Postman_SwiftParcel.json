@@ -1,0 +1,23 @@
+{
+  "info": { "name": "SwiftParcel ITUE301", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [
+    { "name": "Health", "request": { "method": "GET", "url": "http://localhost:5000/api/v1/health" } },
+    { "name": "Register", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"name\":\"Test Customer\",\n  \"email\":\"{{customer_email}}\",\n  \"password\":\"{{customer_password}}\",\n  \"phone\":\"9876543210\"\n}" }, "url": "http://localhost:5000/api/v1/auth/register" } },
+    { "name": "Login", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"email\":\"{{customer_email}}\",\n  \"password\":\"{{customer_password}}\"\n}" }, "url": "http://localhost:5000/api/v1/auth/login" } },
+    { "name": "List hubs", "request": { "method": "GET", "url": "http://localhost:5000/api/v1/hubs" } },
+    { "name": "My parcels", "request": { "method": "GET", "header": [{ "key": "Authorization", "value": "Bearer {{customer_token}}" }], "url": "http://localhost:5000/api/v1/parcels/my" } },
+    { "name": "Book parcel", "request": { "method": "POST", "header": [{ "key": "Authorization", "value": "Bearer {{customer_token}}" }, { "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"originHubId\":\"{{hub_id}}\",\n  \"destinationCity\":\"Rajkot\",\n  \"weightKg\":2,\n  \"serviceType\":\"express\"\n}" }, "url": "http://localhost:5000/api/v1/parcels" } },
+    { "name": "Cancel parcel", "request": { "method": "PATCH", "header": [{ "key": "Authorization", "value": "Bearer {{customer_token}}" }], "url": "http://localhost:5000/api/v1/parcels/{{parcel_id}}/cancel" } },
+    { "name": "Update parcel status", "request": { "method": "PATCH", "header": [{ "key": "Authorization", "value": "Bearer {{agent_token}}" }, { "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"status\":\"in-transit\"\n}" }, "url": "http://localhost:5000/api/v1/parcels/{{parcel_id}}/status" } },
+    { "name": "List all parcels as agent", "request": { "method": "GET", "header": [{ "key": "Authorization", "value": "Bearer {{agent_token}}" }], "url": "http://localhost:5000/api/v1/parcels" } },
+    { "name": "Toggle hub", "request": { "method": "PATCH", "header": [{ "key": "Authorization", "value": "Bearer {{agent_token}}" }], "url": "http://localhost:5000/api/v1/hubs/{{hub_id}}" } }
+  ],
+  "variable": [
+    { "key": "customer_token", "value": "" },
+    { "key": "agent_token", "value": "" },
+    { "key": "hub_id", "value": "" },
+    { "key": "parcel_id", "value": "" },
+    { "key": "customer_email", "value": "" },
+    { "key": "customer_password", "value": "" }
+  ]
+}

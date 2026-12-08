@@ -1,0 +1,61 @@
+node_modules/
+
+# Environment files: keep templates, ignore real/local variants.
+.env*
+env
+env.*
+*.env
+*.env.*
+!.env.example
+!*.env.example
+
+# Build output
+dist/
+build/
+coverage/
+frontend/dist/
+backend/dist/
+
+# Local databases, dumps, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bson
+*.dump
+*.archive
+*.sql
+*.sql.gz
+*.mongodump
+*.backup.*
+*.bak.*
+*.bak
+*.backup
+*.old
+
+# Logs and temporary files
+*.log
+logs/
+
+# Private keys, certificates, and credential material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+credentials.*
+secrets.*
+*.credentials
+*.secret
+*_credentials.*
+*-credentials.*
+service-account*.json
+*service-account*.json
+*.token
+.npmrc
+
+# Generated report artifacts
+*.pdf
+docs/*_SetA_Report.md

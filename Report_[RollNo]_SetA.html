@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>[RollNo] Set A Report</title>
+  <style>
+    body { max-width: 900px; margin: 40px auto; font-family: Arial, sans-serif; color: #172033; line-height: 1.55; }
+    h1, h2 { color: #102a43; } h1 { border-bottom: 4px solid #e9b44c; padding-bottom: 12px; }
+    .placeholder { border: 2px dashed #9fb3c8; padding: 28px; margin: 18px 0; color: #627d98; text-align: center; }
+    table { width: 100%; border-collapse: collapse; } th, td { border: 1px solid #bcccdc; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1>SwiftParcel — ITUE301 Set A Report</h1>
+  <p><strong>Roll Number:</strong> [RollNo]<br><strong>Name:</strong> [Student Name]<br><strong>Batch:</strong> [A/B/C]<br><strong>Date:</strong> 08/12/2026</p>
+
+  <h2>1. Objectives</h2>
+  <p>Build a full-stack parcel booking, cancellation and tracking platform using React, Express, MongoDB and Mongoose.</p>
+
+  <h2>2. Architecture</h2>
+  <p>React SPA → Express REST API → Mongoose → MongoDB. JWT protects customer and agent operations.</p>
+
+  <h2>3. Implementation</h2>
+  <h3>Task 1 — Component architecture and routing</h3>
+  <p>Describe the Context API, protected routes, ParcelCard and charge derivation.</p>
+  <h3>Task 2 — API and lazy loading</h3>
+  <p>Describe fetch states, cancellation, filtering and the lazy AgentPanel bundle.</p>
+  <h3>Task 3 — REST API and middleware</h3>
+  <p>Describe the middleware pipeline, authentication and authorization.</p>
+  <h3>Task 4 — MongoDB and business rules</h3>
+  <p>Describe schemas, indexes, validation, ownership and status progression.</p>
+  <h3>Task 5 — Cache and events</h3>
+  <p>Describe X-Cache, 60-second TTL, invalidation and asynchronous SMS simulation.</p>
+
+  <h2>4. Database design</h2>
+  <p>Customer, Hub and Parcel collections with references and timestamps.</p>
+
+  <h2>5. API documentation</h2>
+  <p>Attach the Postman collection and summarize the eight endpoints.</p>
+
+  <h2>6. Performance evidence</h2>
+  <div class="placeholder">Paste Lazy AgentPanel build chunk screenshot here</div>
+  <div class="placeholder">Paste Slow 3G Network screenshot here</div>
+  <table><tr><th>Cache type</th><th>3 recorded times</th><th>Average</th></tr>
+    <tr><td>MISS</td><td></td><td></td></tr><tr><td>HIT</td><td></td><td></td></tr></table>
+
+  <h2>7. Scaling analysis</h2>
+  <p>Replace instance-local cache with Redis and in-process EventEmitter work with a durable message broker.</p>
+
+  <h2>8. Testing</h2>
+  <p>List unit tests and database/Postman tests actually performed. Do not include unexecuted tests as passed.</p>
+
+  <h2>9. Viva preparation</h2>
+  <p>Be ready to explain every line, routing, JWT, Mongoose validation, cache invalidation and event timing.</p>
+
+  <h2>10. Screenshots</h2>
+  <div class="placeholder">Paste screenshots: registration, login, hub cache, booking, cancellation, status transition and 404/validation/error responses</div>
+
+  <script>window.print = window.print;</script>
+</body>
+</html>
